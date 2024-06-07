@@ -33,3 +33,11 @@
 - [Dubbo Architecture](https://cn.dubbo.apache.org/en/docs/v2.7/user/preface/architecture/)
 
 ![image](https://github.com/xiaoxpai/dubbo/assets/39144603/f74ba1c9-be8f-4c35-8b6f-3cefd2fd50e7)
+
+  
+![image](https://github.com/xiaoxpai/dubbo/assets/39144603/793f9643-fcd5-49ff-b2da-f9583ca55176)
+
+
+
+
+
