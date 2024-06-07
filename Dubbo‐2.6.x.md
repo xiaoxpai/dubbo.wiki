@@ -30,4 +30,4 @@
 ### 拓展
 
 如果你想了解Dubbo是如何工作的，可以参考架构部分
-[Dubbo Architecture](https://cn.dubbo.apache.org/en/docs/v2.7/user/preface/architecture/)
+- [Dubbo Architecture](https://cn.dubbo.apache.org/en/docs/v2.7/user/preface/architecture/)
